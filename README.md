@@ -98,3 +98,7 @@ git tag --list
 普通主题规则由根入口或母规则指向。Codex 的自动发现沿项目根到当前工作目录查找 `AGENTS.md`。如果从根目录启动并指定做上烟任务，根入口会明确要求读取上烟的项目文件。 [Codex 官方说明](https://developers.openai.com/codex/guides/agents-md)
 
 网页版项目可集中保存项目指令和资料，并在下一条项目对话里重新提供指定版本与当前任务。 [ChatGPT 项目官方说明](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+## 2026-12-02 云端迁移入口
+
+首次使用 Codex 请打开 [CLOUD_SETUP.md](CLOUD_SETUP.md)，核对 [迁移记录](MIGRATION_20261202.md) 和 [数据清单](projects/APC5/DATA_MANIFEST.md)。上方原有 v0.2.0 版本说明保留；本次可核验的基线规则正文为 v0.1.0，后续修订另存于 [revisions/unreleased](revisions/unreleased/README.md)，未擅自发布规则新版。云端环境和真实数据复现尚未验收。
